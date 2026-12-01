@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Alwan Shaikh — Developer</title><desc id="d">Minimal dark banner with lime accents and abstract orbital linework.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151913"/><stop offset="1" stop-color="#080a08"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#c7ff4a" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="16" fill="url(#bg)"/><rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+<rect x="24" y="24" width="1152" height="252" rx="8" fill="none" stroke="#c7ff4a" stroke-opacity=".25"/>
+<text x="66" y="75" fill="#c7ff4a" font-family="monospace" font-size="13" letter-spacing="4">INDEPENDENT DEVELOPER / INDIA</text>
+<text x="62" y="164" fill="#f1f3ed" font-family="Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-3">ALWAN SHAIKH</text>
+<text x="68" y="207" fill="#c5cbbf" font-family="monospace" font-size="16" letter-spacing="2">DEVELOPER  ·  CREATIVE TECHNOLOGIST</text>
+<g transform="translate(980 145)" fill="none" stroke="#c7ff4a">
+ <ellipse rx="122" ry="48" transform="rotate(-30)" stroke-opacity=".75"/>
+ <ellipse rx="122" ry="48" transform="rotate(48)" stroke-opacity=".38"/>
+ <circle r="34" stroke-opacity=".65"/><path d="M-52 0H52M0 -52V52" stroke-opacity=".3"/>
+ <circle r="6" fill="#c7ff4a" stroke="none"/>
+</g>
+<text x="68" y="258" fill="#899181" font-family="monospace" font-size="11" letter-spacing="2">BUILDING SOFTWARE &amp; DIGITAL EXPERIENCES</text>
+<text x="1132" y="258" text-anchor="end" fill="#899181" font-family="monospace" font-size="10">AS / 001</text>
+</svg>
