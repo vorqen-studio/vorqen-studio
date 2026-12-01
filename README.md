@@ -1,44 +1,84 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/profile-header.svg" alt="Alwan Shaikh — Developer and Creative Technologist" width="100%" />
-<br />
-Building thoughtful software and distinctive digital experiences.
-Portfolio · GitHub · VORQEN STUDIO
+  <img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/hero.svg" width="100%" alt="Alwan Shaikh — Developer and Creative Technologist" />
+  <br />
+  <a href="https://github.com/vorqen-studio">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/vorqen-studio?tab=repositories">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/vorqen-studio/Portfolio">Portfolio repo</a>
 </div>
----
-About
-I'm Alwan Shaikh, a developer interested in the intersection of software engineering, creative technology, and product design.
-I enjoy turning ideas into useful digital products — from web experiences and desktop applications to interactive 3D interfaces.
-Currently exploring desktop applications, frontend engineering, and creative development.
-Interested in well-crafted interfaces, performance, and practical product architecture.
-Building and experimenting under VORQEN STUDIO.
-What I work with
-Area	Technologies
-Languages	TypeScript, JavaScript, Rust
-Frontend	React, Next.js, HTML, CSS, Tailwind CSS
-Desktop	Tauri
-3D & Creative	Three.js, React Three Fiber
-Tools	Git, GitHub, Vite, VS Code
-Selected work
-> A selection of projects and experiments. Project status is stated transparently.
-Project	What it is	Status
-VORQEN Portfolio	Portfolio and digital presence for VORQEN STUDIO.	Development
-Norra Architecture Studio	Digital experience for an architecture-focused brand.	Development
-Desktop Companion	Windows desktop companion exploring native integrations, media, widgets, and ambient experiences.	In progress
-Swaply	Skill-exchange product prototype built for a hackathon.	Prototype
-Currently exploring
-Native-feeling Windows experiences with Tauri and Rust
-Performance-conscious React and TypeScript applications
-Interactive interfaces and real-time 3D with Three.js
-Design systems that balance visual character with usability
-GitHub activity
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vorqen-studio&show_icons=true&hide_border=true&theme=transparent&title_color=c7ff4a&icon_color=c7ff4a&text_color=c9c9c9&bg_color=00000000" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vorqen-studio&layout=compact&hide_border=true&theme=transparent&title_color=c7ff4a&text_color=c9c9c9&bg_color=00000000" alt="Most used languages" />
+
 <br />
-<img src="https://streak-stats.demolab.com?user=vorqen-studio&hide_border=true&background=00000000&ring=c7ff4a&fire=c7ff4a&currStreakLabel=c7ff4a&sideLabels=c9c9c9&dates=888888&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub contribution streak" />
-</div>
----
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>ABOUT</h3>
+      I’m Alwan — a developer who enjoys building useful software and distinctive digital experiences.
+      <br /><br />
+      Currently exploring desktop apps, frontend engineering and creative technology.
+    </td>
+    <td width="42%" valign="top">
+      <h3>FOCUS</h3>
+      <code>Product development</code><br />
+      <code>Creative engineering</code><br />
+      <code>Performance-minded UI</code><br />
+      <code>Interactive 3D</code>
+    </td>
+  </tr>
+</table>
+
+<h3>TOOLKIT</h3>
+<p>
+  <strong>Languages</strong><br />
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,html,css" alt="TypeScript, JavaScript, Rust, HTML and CSS" />
+</p>
+<p>
+  <strong>Frameworks &amp; platforms</strong><br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,tauri,threejs" alt="React, Next.js, Tailwind CSS, Vite, Tauri and Three.js" />
+</p>
+<p>
+  <strong>Tools</strong><br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code and Figma" />
+</p>
+
+<h3>SELECTED WORK</h3>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vorqen-studio/Portfolio">
+        <img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-vorqen.svg" width="100%" alt="VORQEN Portfolio project card" />
+      </a>
+      <sub>Portfolio · Studio website and digital presence</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vorqen-studio/norra-architecture-studio">
+        <img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-norra.svg" width="100%" alt="Norra Architecture project card" />
+      </a>
+      <sub>Norra · Architecture-focused digital experience</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arkpco-hackathon/Swaply">
+        <img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-swaply.svg" width="100%" alt="Swaply project card" />
+      </a>
+      <sub>Swaply · Skill-exchange product prototype</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-companion.svg" width="100%" alt="Desktop Companion project card" />
+      <sub>Desktop Companion · Windows companion app · In progress</sub>
+    </td>
+  </tr>
+</table>
+
+<h3>ACTIVITY</h3>
+<p>
+  Explore my repositories and recent work:
+  <a href="https://github.com/vorqen-studio?tab=repositories">Browse repositories ↗</a>
+</p>
+
+<br />
 <div align="center">
-ALWAN SHAIKH · DEVELOPER / CREATIVE TECHNOLOGIST
-<sub>Curiosity into code. Ideas into products.</sub>
+  <sub><b>ALWAN SHAIKH</b> &nbsp; / &nbsp; BUILD WITH CURIOSITY.</sub>
 </div>
