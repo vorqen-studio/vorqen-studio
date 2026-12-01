@@ -1,103 +1,112 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/hero-fluid.gif" width="100%" alt="Alwan Shaikh — animated fluid typography hero" />
+# ALWAN SHAIKH
 
-<br />
+**Developer · Creative Technologist · Builder**
 
-**Developer · Creative Technologist · Product Builder**
+I design and build digital experiences at the intersection of technology, design, and experimentation.
 
-[Repositories](https://github.com/vorqen-studio?tab=repositories) &nbsp; / &nbsp; [VORQEN Studio](https://github.com/vorqen-studio)
+<br/>
+
+[GitHub](https://github.com/vorqen-studio) · [Norra](https://norra-architecture-studio.vercel.app/) · [Eunoia](https://eunoia-ai-frontend.onrender.com/)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## 01 / ABOUT
 
-### A LITTLE ABOUT ME
+I'm Alwan, a developer and creative technologist interested in building thoughtful digital products.
 
-I build software and digital experiences, with a focus on thoughtful interfaces, creative technology and useful products.
+My work spans web development, interface design, creative technology, and software experimentation. I enjoy taking ideas from concept to implementation, with a focus on the details that make products feel considered and complete.
 
-Currently exploring **frontend engineering, desktop apps and interactive 3D**.
+Currently building through **VORQEN STUDIO**.
 
-</td>
-<td width="42%" valign="top">
+---
 
-### CURRENT FOCUS
+## 02 / SELECTED WORK
 
-`01` Product development
+### 01. Norra Architecture Studio
 
-`02` Creative engineering
+A digital architecture studio experience.
 
-`03` Performance-minded UI
+**Built with:** Next.js · React · TypeScript · GSAP
 
-`04` Interactive experiences
+[Repository ↗](https://github.com/vorqen-studio/norra-architecture-studio) · [Live Website ↗](https://norra-architecture-studio.vercel.app/)
 
-</td>
-</tr>
-</table>
+---
 
-### TOOLKIT
+### 02. Eunoia AI
 
-<p><strong>LANGUAGES</strong><br />
-<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" height="42" alt="TypeScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript" /></a>
-<a href="https://www.rust-lang.org/" title="Rust"><img src="https://skillicons.dev/icons?i=rust" height="42" alt="Rust" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS" /></a>
-</p>
+An AI-focused project currently showcased through its live deployment.
 
-<p><strong>FRAMEWORKS &amp; CREATIVE DEVELOPMENT</strong><br />
-<a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" height="42" alt="React" /></a>
-<a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" height="42" alt="Next.js" /></a>
-<a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" height="42" alt="Tailwind CSS" /></a>
-<a href="https://vite.dev/" title="Vite"><img src="https://skillicons.dev/icons?i=vite" height="42" alt="Vite" /></a>
-<a href="https://tauri.app/" title="Tauri"><img src="https://skillicons.dev/icons?i=tauri" height="42" alt="Tauri" /></a>
-<a href="https://threejs.org/" title="Three.js"><img src="https://skillicons.dev/icons?i=threejs" height="42" alt="Three.js" /></a>
-</p>
+[Repository ↗](https://github.com/vorqen-studio/eunoia-ai) · [Live Demo ↗](https://eunoia-ai-frontend.onrender.com/)
 
-<p><strong>TOOLS</strong><br />
-<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" /></a>
-<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a>
-<a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode" height="42" alt="VS Code" /></a>
-<a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma" height="42" alt="Figma" /></a>
-</p>
+---
 
-<sub>Icons link to official documentation. GitHub README does not run custom hover CSS or JavaScript; links and native image titles provide lightweight interaction.</sub>
+### 03. Desktop Companion
 
-### SELECTED WORK
+An experimental Windows desktop companion focused on a native-feeling experience, media interaction, customization, and performance.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/vorqen-studio/Portfolio"><img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-vorqen.svg" width="100%" alt="VORQEN project card" /></a>
-<sub>Studio portfolio and digital presence · <a href="https://github.com/vorqen-studio/Portfolio">Repository ↗</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/vorqen-studio/norra-architecture-studio"><img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-norra.svg" width="100%" alt="Norra project card" /></a>
-<sub>Architecture-focused digital experience · <a href="https://github.com/vorqen-studio/norra-architecture-studio">Repository ↗</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/arkpco-hackathon/Swaply"><img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-swaply.svg" width="100%" alt="Swaply project card" /></a>
-<sub>Skill-exchange product prototype · <a href="https://github.com/arkpco-hackathon/Swaply">Repository ↗</a></sub>
-</td>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/vorqen-studio/vorqen-studio/main/assets/project-desktop.svg" width="100%" alt="Desktop Companion project card" />
-<sub>Windows desktop companion · In development</sub>
-</td>
-</tr>
-</table>
+**Planned stack:** Tauri 2 · React · TypeScript · Rust · SQLite
 
-### ACTIVITY
+`IN DEVELOPMENT`
 
-<a href="https://github.com/vorqen-studio?tab=repositories">Explore all repositories ↗</a>
+---
+
+### Additional Work
+
+**VORQEN Portfolio** — [Explore repository ↗](https://github.com/vorqen-studio/Portfolio)
+
+---
+
+## 03 / TECHNOLOGY
+
+<div align="center">
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" alt="HTML, CSS, JavaScript, TypeScript, React and Next.js" />
+
+<br/><br/>
+
+**TOOLS & TECHNOLOGIES**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" alt="Git, GitHub, VS Code, Figma and Vercel" />
+
+<br/><br/>
+
+**EXPLORING**
+
+<img src="https://skillicons.dev/icons?i=rust,tauri,sqlite" alt="Rust, Tauri and SQLite" />
+
+</div>
+
+---
+
+## 04 / CURRENTLY
+
+- Building a Windows desktop companion.
+- Exploring native desktop development with Tauri and Rust.
+- Developing digital experiences through VORQEN STUDIO.
+- Experimenting with interaction design and motion.
+
+---
+
+## 05 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vorqen-studio&bg_color=0d1117&color=e6e6e6&line=c5f467&point=c5f467&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+
+</div>
 
 ---
 
 <div align="center">
-<sub><strong>ALWAN SHAIKH</strong> &nbsp; / &nbsp; BUILD WITH CURIOSITY.</sub>
+
+**BUILD WITH INTENTION.**
+
+<sub>Alwan Shaikh · VORQEN STUDIO</sub>
+
 </div>
